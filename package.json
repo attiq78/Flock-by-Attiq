@@ -15,7 +15,7 @@
     "lucide-react": "^0.460.0",
     "mongodb": "^6.3.0",
     "mongoose": "^8.0.3",
-    "next": "15.5.3",
+    "next": "15.5.9",
     "next-auth": "^4.24.5",
     "react": "19.1.0",
     "react-dom": "19.1.0",
